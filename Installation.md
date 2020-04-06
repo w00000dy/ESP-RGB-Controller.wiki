@@ -13,10 +13,11 @@ It has a lot of options and can be used for the ESP8266 and ESP32.
 You can find it on Espressif's download page here: https://www.espressif.com/en/support/download/other-tools<br>(if the link changed, just search for `esp flash download tool`)
 
 <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP%20Flash%20Download%20Tools.png">
-After downloading the file, unzip it and start `flash_download_tools_v3.6.8.exe`
+
+After downloading the file, unzip it and start `flash_download_tools_v3.6.8.exe`.
 
 ## 3. Flashing the firmware bin files
-<img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP8266%20DownloadTool.png" height="400px" align="right">After starting `flash_download_tools_v3.6.8.exe` there should pop up a small window. Now just click on the `ESP8266 DownloadTool` Button.
+<img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP8266%20DownloadTool.png" height="400px" align="right">After starting `flash_download_tools_v3.6.8.exe` there should pop up a small window. Now just click on the `ESP8266 DownloadTool` button.
 Now a new window opens. 
 - Under the SPIDownload section select the `ESP-RGB-Controller_[...]_code_v[...].bin` file by clicking on the first `...` button
 - In the Textfield next to the "@" char put in this adress: `0x0`
@@ -33,4 +34,4 @@ Now a new window opens.
 - _(optionally)_ click on **ERASE** to erase the entire flash chip
 - click on `START`
 
-Now the firmwave will be flashed to the ESP.
+Now the firmwave will be flashed to the ESP. When the firmware flashing was successful you see this: <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP8266%20DownloadTool_finish.png" width="50px">
