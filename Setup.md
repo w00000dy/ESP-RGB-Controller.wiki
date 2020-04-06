@@ -9,4 +9,6 @@ Now you will get to the wifi setup page and you can configure your wifi.
 Connect your ESP to serial monitor and set baud rate to 9600. At every the ESP will print its IP-Adress.
 
 ## 3. Open ESP-RGB-Controller page
-Go into the same network as the ESP and connect to http://[IP.of.ES.P]/
+Go into the same network as the ESP and connect to http://[IP of ESP]/
+
+Now you can controll your RGB-Strips with your ESP board.
