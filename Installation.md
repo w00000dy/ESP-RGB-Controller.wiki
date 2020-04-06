@@ -11,6 +11,7 @@ Code:
 Espressif has an official GUI tool for Windows.
 It has a lot of options and can be used for the ESP8266 and ESP32.
 You can find it on Espressif's download page here: https://www.espressif.com/en/support/download/other-tools<br>(if the link changed, just search for `esp flash download tool`)
+
 <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP%20Flash%20Download%20Tools.png">
 After downloading the file, unzip it and start `flash_download_tools_v3.6.8.exe`
 
