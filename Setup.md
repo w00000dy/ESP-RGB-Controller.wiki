@@ -2,5 +2,11 @@
 When your ESP hasn't saved any wifi connections it will create a <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP-RGB-setup_wifi.jpg" height="40px"> wifi. Connect to this wifi. Usually you get a message that you need to sign in to the network. <img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/ESP-RGB-setup_captivePortal.png" height="40px"> Click on it and you will get to the wifi setup page. Now you can configure your wifi.
 
 **If you don't get the message to sign in to the network:**<br>
-Connect to the wifi and open this URL: http://192.168.4.1
+Connect to the wifi and open this URL: http://192.168.4.1/
 Now you will get to the wifi setup page and you can configure your wifi.
+
+## 2. Get IP-Adress
+Connect your ESP to serial monitor and set baud rate to 9600. At every the ESP will print its IP-Adress.
+
+## 3. Open ESP-RGB-Controller page
+Go into the same network as the ESP and connect to http://[IP.ov.ES.P]/
