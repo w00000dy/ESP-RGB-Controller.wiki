@@ -6,7 +6,7 @@ Connect to the wifi and open this URL: http://192.168.4.1/
 Now you will get to the wifi setup page and you can configure your wifi.
 
 ## 2. Get IP-Adress
-Connect your ESP to serial monitor and set baud rate to 9600. At every the ESP will print its IP-Adress.<br>
+Connect your ESP to serial monitor and set baud rate to 9600. At every boot the ESP will print its IP-Adress.<br>
 **Or:**<br>
 Look at your router devices list. The hostname of the esp is something like this: `ESP-RGB-Controller-8346362`
 The hostname is generated from the esp chip-id. So the last number can differ.
