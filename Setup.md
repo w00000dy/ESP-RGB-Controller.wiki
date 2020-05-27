@@ -15,3 +15,8 @@ The hostname is generated from the ESP chip-id. So the last number can differ.
 Go into the same network as the ESP and connect to http://[IP of ESP]/
 
 Now you can controll your RGB-Strips with your ESP board.
+
+## 4. Set the number of leds
+It's importent for some effects to set the correct number of leds. To set the number of leds click on the settings icon at the bottom right corner <img src="https://raw.githubusercontent.com/WoodyLetsCode/ESP-RGB-Controller/master/images/ESP-RGB-settings.png"> and type in the correct amount of leds in your led strip. Now click on SAVE and than on RESTART.
+
+Now you have finished the setup and you can use your ESP-RGB-Controller. Have fun! 😄
