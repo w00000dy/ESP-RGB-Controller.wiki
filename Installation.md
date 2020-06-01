@@ -17,7 +17,7 @@ You can find it on Espressif's download page here: https://www.espressif.com/en/
 After downloading the file, unzip it and start `flash_download_tools_v3.6.8.exe`.
 
 ## 3. Flashing the firmware bin files
-<img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP8266%20DownloadTool.png" height="400px" align="right">After starting `flash_download_tools_v3.6.8.exe` there should pop up a small window. Now just click on the `ESP8266 DownloadTool` button.
+<img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP8266%20DownloadTool.png" height="400px" align="right"><img src="https://github.com/WoodyLetsCode/ESP-RGB-Controller/raw/master/images/ESP-RGB-DownloadTool_Dev.png" height="200px" align="right">After starting `flash_download_tools_v3.6.8.exe` there should pop up two small windows. Now just click on the `Developer Mode` and`ESP8266 DownloadTool` button.
 Now a new window opens. 
 - Under the SPIDownload section select the `ESP-RGB-Controller_[...]_code_v[...].bin` file by clicking on the first `...` button
 - In the Textfield next to the "@" char put in this adress: `0x0`
