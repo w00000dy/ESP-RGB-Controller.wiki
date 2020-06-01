@@ -24,7 +24,7 @@ Now a new window opens.
 - After that click on the second `...` button and select the `ESP-RGB-Controller_[...]_spiffs_v[...].bin` file
 - In the Textfield next to the second "@" char put in this adress: `0x00300000`
 - Than make sure that both files are checked
-- Click on the `Default` button
+- **Click on the `Default` button**
 - Select the COM Port of your ESP (usually it's **not** `COM1`)
 - BAUD can be set to `921600`
 - Verify that everything looks like one of the two pictures below
